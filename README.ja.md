@@ -1,0 +1,50 @@
+# celeb-db 公開統計データセット（2026-12-27 版）
+
+有名人データベース [celeb-db.com](https://celeb-db.com/jp/)（収録 **50,811名**、2026年12月27日時点）の独自集計から書き出した、機械可読な CSV データセット一式です。
+
+統計ハブ: **[日本語版 統計ページ](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/)** ・ **[英語版 Statistics Hub](https://celeb-db.com/en/stats/)** ・ **[元号別生まれ年・年齢早見表](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/)**
+
+English documentation is in [`README.md`](./README.md).
+
+## 収録データ一覧（全15ファイル）
+
+### 日本語版集計（`data/ja/`・5ファイル）
+
+| ファイル | 行数 | 内容 | 公開ページ |
+| --- | ---: | --- | --- |
+| `data/ja/birthdays.csv` | 366 | 全366日の誕生日ランキング（50,058名） | [誕生日統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E8%AA%95%E7%94%9F%E6%97%A5/) |
+| `data/ja/deaths.csv` | 38 | 1989〜2026年の没年別統計（5,201名） | [没年統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E6%B2%A1%E5%B9%B4/) |
+| `data/ja/death-days.csv` | 366 | 全366日の命日ランキング（7,634名） | [命日統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%91%BD%E6%97%A5/) |
+| `data/ja/heights.csv` | 9 | 10cm階級別の身長分布・日本出身内訳（20,459名） | [身長統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E8%BA%AB%E9%95%B7/) |
+| `data/ja/awards.csv` | 20 | 主要20賞の受賞・受章者数ランキング（3,137名） | [受賞統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%8F%97%E8%B3%9E/) |
+
+### 英語版集計（`data/en/`・10ファイル）
+
+| ファイル | 行数 | 内容 | 公開ページ |
+| --- | ---: | --- | --- |
+| `data/en/birthdays.csv` | 366 | 全366日の誕生日ランキング（50,217名） | [Birthday Rankings](https://celeb-db.com/en/birthday/rankings/) |
+| `data/en/deaths.csv` | 38 | 1989〜2026年の没年別統計（5,201名） | [Death Year Rankings](https://celeb-db.com/en/died/rankings/) |
+| `data/en/death-days.csv` | 366 | 全366日の命日ランキング（7,634名） | [Death Anniversary Rankings](https://celeb-db.com/en/died-on/rankings/) |
+| `data/en/heights.csv` | 9 | 10cm階級別の身長分布（20,502名） | [Height Statistics](https://celeb-db.com/en/stats/heights/) |
+| `data/en/awards.csv` | 20 | 主要20賞ランキング（3,137名） | [Award Statistics](https://celeb-db.com/en/stats/awards/) |
+| `data/en/countries.csv` | 152 | 出身国別人数（49,475名） | [Country Statistics](https://celeb-db.com/en/stats/countries/) |
+| `data/en/occupations.csv` | 443 | 職業別人数・多重集計（50,317名） | [Occupation Statistics](https://celeb-db.com/en/stats/occupations/) |
+| `data/en/universities.csv` | 488 | 出身大学別人数（14,532名） | [University Statistics](https://celeb-db.com/en/stats/universities/) |
+| `data/en/born-decades.csv` | 35 | 生まれ年代別人数（50,635名） | [Birth Decade Statistics](https://celeb-db.com/en/stats/born-decades/) |
+| `data/en/zodiac.csv` | 12 | 星座別人数（50,217名） | [Zodiac Statistics](https://celeb-db.com/en/stats/zodiac/) |
+
+## 主な集計結果（2026-12-27 時点・実測値）
+
+- **身長（有効値 100〜240cm・日本語版 20,459名）**: 全体平均 **177.6cm**（中央値 **178cm**）、日本出身 8,004名の平均 **171.2cm**（中央値 **172cm**）。最多階級は 180〜189cm（6,495名・31.7%）。バスケットボール選手（1,394名、平均 197.4cm）などスポーツ選手の公表率が高さに影響しています。
+- **主要20賞（重複除き 3,137名）**: 1位 エミー賞（507名）、2位 ゴールデングローブ賞（370名）、3位 紫綬褒章（364名・うち日本出身 349名）、4位 日本アカデミー賞（329名・うち日本出身 324名）、5位 グラミー賞（260名）。
+- **命日・没年（没年月日判明 7,634名 / 1989〜2026年 5,201名）**: 命日の最多は **1月20日・12月12日**（各33名）、最少は **2月29日**（2名）。2026年の記録は 504名（日本出身 279名、没年齢中央値 80歳）。
+- **誕生日（日本語版 50,058名）**: 最多は **1月1日**（176名・元日登録の慣行偏りを含む）、次いで 1月20日（174名）、8月8日（173名）。最少は **2月29日**（39名）。
+- **和暦・西暦の人口分布**: 昭和生まれ **34,741名**、平成生まれ **12,393名**、大正生まれ **1,118名**、明治生まれ **1,493名**（いずれも [元号別早見表](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/) で2027年年齢と対応付け）。
+
+## 利用上の注意（標本の偏り）
+
+すべての数値は「celeb-db.com の収録標本」に対する集計であり、一般人口の分布ではありません。身長はスポーツ選手・モデルの公表率が高く、誕生日1月1日は出典側の仮日付慣行の影響を受けます。また、日本語版と英語版のわずかな人数差は言語別の検索掲載対象の違いによります。各統計ページで標本偏りと生成AIによる所感執筆・運営者確認の編集方針を明示しています。
+
+## 利用条件・出典表記
+
+**CC BY-SA 4.0**（[運営者情報・出典方針](https://celeb-db.com/jp/about/) 準拠）のもとで公開しています。引用・再配布時は `celeb-db.com` および該当統計ページへの出典明記・リンクをお願いします。

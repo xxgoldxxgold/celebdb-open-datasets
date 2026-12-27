@@ -1,0 +1,548 @@
+{
+  "profile": "tabular-data-package",
+  "name": "celebdb-open-datasets",
+  "title": "celeb-db.com Open Statistical Datasets",
+  "homepage": "https://celeb-db.com/en/stats/",
+  "version": "2026-12-27",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "celeb-db.com (50,811 profiles)",
+      "path": "https://celeb-db.com/en/about/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "en_birthdays",
+      "path": "data/en/birthdays.csv",
+      "title": "Celebrity Birthdays Ranking (366 Days, EN)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 366,
+      "schema": {
+        "fields": [
+          {
+            "name": "Rank",
+            "type": "integer"
+          },
+          {
+            "name": "Month",
+            "type": "integer"
+          },
+          {
+            "name": "Day",
+            "type": "integer"
+          },
+          {
+            "name": "People",
+            "type": "integer"
+          },
+          {
+            "name": "From Japan",
+            "type": "integer"
+          },
+          {
+            "name": "Directory URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "en_deaths",
+      "path": "data/en/deaths.csv",
+      "title": "Celebrity Deaths by Year (1989-2026, EN)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 38,
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer"
+          },
+          {
+            "name": "People",
+            "type": "integer"
+          },
+          {
+            "name": "From Japan",
+            "type": "integer"
+          },
+          {
+            "name": "Median Age",
+            "type": "integer"
+          },
+          {
+            "name": "Directory URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "en_death-days",
+      "path": "data/en/death-days.csv",
+      "title": "Celebrity Death Anniversaries Ranking (366 Days, EN)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 366,
+      "schema": {
+        "fields": [
+          {
+            "name": "Rank",
+            "type": "integer"
+          },
+          {
+            "name": "Month",
+            "type": "integer"
+          },
+          {
+            "name": "Day",
+            "type": "integer"
+          },
+          {
+            "name": "People",
+            "type": "integer"
+          },
+          {
+            "name": "From Japan",
+            "type": "integer"
+          },
+          {
+            "name": "Directory URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "en_heights",
+      "path": "data/en/heights.csv",
+      "title": "Celebrity Height Distribution by 10cm Band (EN)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 9,
+      "schema": {
+        "fields": [
+          {
+            "name": "Band",
+            "type": "string"
+          },
+          {
+            "name": "People",
+            "type": "integer"
+          },
+          {
+            "name": "From Japan",
+            "type": "integer"
+          },
+          {
+            "name": "Share %",
+            "type": "number"
+          },
+          {
+            "name": "Mean cm",
+            "type": "number"
+          },
+          {
+            "name": "Directory URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "en_awards",
+      "path": "data/en/awards.csv",
+      "title": "Celebrity Major Awards Ranking (20 Awards, EN)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 20,
+      "schema": {
+        "fields": [
+          {
+            "name": "Rank",
+            "type": "integer"
+          },
+          {
+            "name": "Award",
+            "type": "string"
+          },
+          {
+            "name": "People",
+            "type": "integer"
+          },
+          {
+            "name": "From Japan",
+            "type": "integer"
+          },
+          {
+            "name": "Share %",
+            "type": "number"
+          },
+          {
+            "name": "Directory URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "en_countries",
+      "path": "data/en/countries.csv",
+      "title": "Celebrity Countries & Regions Ranking (EN)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 152,
+      "schema": {
+        "fields": [
+          {
+            "name": "Rank",
+            "type": "integer"
+          },
+          {
+            "name": "Country",
+            "type": "string"
+          },
+          {
+            "name": "People",
+            "type": "integer"
+          },
+          {
+            "name": "Share %",
+            "type": "number"
+          },
+          {
+            "name": "Directory URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "en_occupations",
+      "path": "data/en/occupations.csv",
+      "title": "Celebrity Occupations Ranking (EN)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 443,
+      "schema": {
+        "fields": [
+          {
+            "name": "Rank",
+            "type": "integer"
+          },
+          {
+            "name": "Occupation",
+            "type": "string"
+          },
+          {
+            "name": "People",
+            "type": "integer"
+          },
+          {
+            "name": "Share %",
+            "type": "number"
+          },
+          {
+            "name": "Directory URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "en_universities",
+      "path": "data/en/universities.csv",
+      "title": "Celebrity Universities Ranking (EN)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 488,
+      "schema": {
+        "fields": [
+          {
+            "name": "Rank",
+            "type": "integer"
+          },
+          {
+            "name": "University",
+            "type": "string"
+          },
+          {
+            "name": "People",
+            "type": "integer"
+          },
+          {
+            "name": "Share %",
+            "type": "number"
+          },
+          {
+            "name": "Directory URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "en_born-decades",
+      "path": "data/en/born-decades.csv",
+      "title": "Celebrity Birth Decades Ranking (EN)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 35,
+      "schema": {
+        "fields": [
+          {
+            "name": "Rank",
+            "type": "integer"
+          },
+          {
+            "name": "Birth Decade",
+            "type": "string"
+          },
+          {
+            "name": "People",
+            "type": "integer"
+          },
+          {
+            "name": "Share %",
+            "type": "number"
+          },
+          {
+            "name": "Directory URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "en_zodiac",
+      "path": "data/en/zodiac.csv",
+      "title": "Celebrity Zodiac Signs Ranking (EN)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 12,
+      "schema": {
+        "fields": [
+          {
+            "name": "Rank",
+            "type": "integer"
+          },
+          {
+            "name": "Zodiac Sign",
+            "type": "string"
+          },
+          {
+            "name": "People",
+            "type": "integer"
+          },
+          {
+            "name": "Share %",
+            "type": "number"
+          },
+          {
+            "name": "Directory URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ja_birthdays",
+      "path": "data/ja/birthdays.csv",
+      "title": "有名人の誕生日ランキング（全366日・日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 366,
+      "schema": {
+        "fields": [
+          {
+            "name": "順位",
+            "type": "integer"
+          },
+          {
+            "name": "月",
+            "type": "integer"
+          },
+          {
+            "name": "日",
+            "type": "integer"
+          },
+          {
+            "name": "人数",
+            "type": "integer"
+          },
+          {
+            "name": "うち日本出身",
+            "type": "integer"
+          },
+          {
+            "name": "一覧の所在地",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ja_deaths",
+      "path": "data/ja/deaths.csv",
+      "title": "有名人の没年別統計（1989年〜2026年・日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 38,
+      "schema": {
+        "fields": [
+          {
+            "name": "年",
+            "type": "integer"
+          },
+          {
+            "name": "亡くなった人数",
+            "type": "integer"
+          },
+          {
+            "name": "うち日本出身",
+            "type": "integer"
+          },
+          {
+            "name": "没年齢の中央値",
+            "type": "integer"
+          },
+          {
+            "name": "一覧の所在地",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ja_death-days",
+      "path": "data/ja/death-days.csv",
+      "title": "有名人の命日ランキング（全366日・日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 366,
+      "schema": {
+        "fields": [
+          {
+            "name": "順位",
+            "type": "integer"
+          },
+          {
+            "name": "月",
+            "type": "integer"
+          },
+          {
+            "name": "日",
+            "type": "integer"
+          },
+          {
+            "name": "人数",
+            "type": "integer"
+          },
+          {
+            "name": "うち日本出身",
+            "type": "integer"
+          },
+          {
+            "name": "一覧の所在地",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ja_heights",
+      "path": "data/ja/heights.csv",
+      "title": "有名人の身長階級別統計（日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 9,
+      "schema": {
+        "fields": [
+          {
+            "name": "階級",
+            "type": "string"
+          },
+          {
+            "name": "人数",
+            "type": "integer"
+          },
+          {
+            "name": "うち日本出身",
+            "type": "integer"
+          },
+          {
+            "name": "割合%",
+            "type": "number"
+          },
+          {
+            "name": "平均身長cm",
+            "type": "number"
+          },
+          {
+            "name": "一覧の所在地",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ja_awards",
+      "path": "data/ja/awards.csv",
+      "title": "有名人の主要賞別受賞者数ランキング（20賞・日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 20,
+      "schema": {
+        "fields": [
+          {
+            "name": "順位",
+            "type": "integer"
+          },
+          {
+            "name": "賞名",
+            "type": "string"
+          },
+          {
+            "name": "人数",
+            "type": "integer"
+          },
+          {
+            "name": "うち日本出身",
+            "type": "integer"
+          },
+          {
+            "name": "割合%",
+            "type": "number"
+          },
+          {
+            "name": "一覧の所在地",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

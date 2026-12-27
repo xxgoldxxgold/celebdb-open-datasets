@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these open statistical datasets, please cite celeb-db.com as below."
+title: "celeb-db Open Statistical Datasets (Birthdays, Heights, Death Anniversaries, Major Awards, Demographics)"
+type: dataset
+authors:
+  - name: "celeb-db.com"
+url: "https://celeb-db.com/en/stats/"
+repository-code: "https://github.com/xxgoldxxgold/celebdb-open-datasets"
+license: CC-BY-SA-4.0
+date-released: "2026-12-27"
+keywords:
+  - open-data
+  - biographical-data
+  - statistics
+  - csv
+  - japan
+  - wikidata

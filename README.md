@@ -1,0 +1,74 @@
+# celeb-db Open Statistical Datasets
+
+Clean, machine-readable CSV aggregate datasets derived from [celeb-db.com](https://celeb-db.com/en/) — a multilingual biographical directory covering **50,811 notable people** (as of **2026-12-27**).
+
+Live interactive hub: **[celeb-db.com/en/stats/](https://celeb-db.com/en/stats/)** · Japanese hub: **[celeb-db.com/jp/統計/](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/)**
+
+## Included Datasets (15 CSVs)
+
+### English Directory Datasets (`data/en/`, 10 CSVs)
+
+| File | Rows | Scope | Live Page |
+| --- | ---: | --- | --- |
+| `data/en/birthdays.csv` | 366 | Calendar-day birth distribution (50,217 profiles) | [Birthday Rankings](https://celeb-db.com/en/birthday/rankings/) |
+| `data/en/deaths.csv` | 38 | Yearly celebrity deaths, 1989–2026 (5,201 profiles) | [Death Year Rankings](https://celeb-db.com/en/died/rankings/) |
+| `data/en/death-days.csv` | 366 | Calendar-day death anniversaries (7,634 profiles) | [Death Anniversary Rankings](https://celeb-db.com/en/died-on/rankings/) |
+| `data/en/heights.csv` | 9 | 10 cm height bands, mean & Japan share (20,502 profiles) | [Height Statistics](https://celeb-db.com/en/stats/heights/) |
+| `data/en/awards.csv` | 20 | Major international & Japanese awards (3,137 recipients) | [Award Statistics](https://celeb-db.com/en/stats/awards/) |
+| `data/en/countries.csv` | 152 | Recorded country/origin groups (49,475 profiles) | [Country Statistics](https://celeb-db.com/en/stats/countries/) |
+| `data/en/occupations.csv` | 443 | Multi-label occupation groups (50,317 profiles) | [Occupation Statistics](https://celeb-db.com/en/stats/occupations/) |
+| `data/en/universities.csv` | 488 | Alumni directory counts (14,532 profiles) | [University Statistics](https://celeb-db.com/en/stats/universities/) |
+| `data/en/born-decades.csv` | 35 | Birth decade counts (50,635 profiles) | [Birth Decade Statistics](https://celeb-db.com/en/stats/born-decades/) |
+| `data/en/zodiac.csv` | 12 | Western zodiac sign counts (50,217 profiles) | [Zodiac Statistics](https://celeb-db.com/en/stats/zodiac/) |
+
+### Japanese Directory Datasets (`data/ja/`, 5 CSVs)
+
+| File | Rows | Scope | Live Page |
+| --- | ---: | --- | --- |
+| `data/ja/birthdays.csv` | 366 | 全366日の誕生日ランキング（50,058名） | [誕生日統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E8%AA%95%E7%94%9F%E6%97%A5/) |
+| `data/ja/deaths.csv` | 38 | 1989〜2026年の没年別統計（5,201名） | [没年統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E6%B2%A1%E5%B9%B4/) |
+| `data/ja/death-days.csv` | 366 | 全366日の命日ランキング（7,634名） | [命日統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%91%BD%E6%97%A5/) |
+| `data/ja/heights.csv` | 9 | 10cm階級別の身長分布（20,459名） | [身長統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E8%BA%AB%E9%95%B7/) |
+| `data/ja/awards.csv` | 20 | 主要20賞の受賞・受章者数（3,137名） | [受賞統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%8F%97%E8%B3%9E/) |
+
+Related Japanese reference hub: [Japanese Era Birth-Year & 2027 Age Tables (Meiji–Heisei)](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/). Full Japanese documentation: [`README.ja.md`](./README.ja.md).
+
+## Key Verified Findings (Snapshot: 2026-12-27)
+
+- **Heights (`20,502` EN / `20,459` JP with recorded height, 100–240 cm)**: Overall mean is **177.6 cm** (median **178 cm**); Japan-origin mean is **171.2 cm** (median **172 cm** in JP). The largest height band is **180–189 cm** (6,499 profiles, **31.7%** in EN), driven partly by athlete coverage (basketball players average **197.6 cm** across 1,326 EN profiles).
+- **Major Awards (`3,137` distinct profiles across 20 curated awards)**: Top awards in the directory are **Emmy Award** (507), **Golden Globe Award** (370), **Medal with Purple Ribbon / 紫綬褒章** (364, 349 from Japan), **Japan Academy Film Prize** (329, 324 from Japan), and **Grammy Award** (260).
+- **366 Death Anniversaries & Yearly Deaths (`7,634` with death date; `5,201` in 1989–2026)**: Most common death dates are **January 20** and **December 12** (**33** profiles each); least common is **February 29** (**2**). Recorded **2026** deaths total **504** (279 from Japan, median age **80**).
+- **Birthdays & Zodiac (`50,217` EN / `50,058` JP)**: Most common birth date is **January 1** (**176** in EN/JP; calendar-day reporting bias applies), followed by **August 8** (175 EN / 173 JP) and **January 20** (174). Least common is **February 29** (**39**). Zodiac signs distribute nearly uniformly (**Virgo** high at 8.82% vs **Sagittarius** low at 7.63%).
+- **Geography, Universities & Occupations**: Top countries are **United States** (15,842 / 32.02%) and **Japan** (13,269 / 26.82%). Top alumni institutions are **University of Tokyo** (473), **Waseda University** (440), **Keio University** (319), **Nihon University** (295), and **Harvard University** (288). Actors appear on 14,229 profiles (28.28%, multi-label).
+
+## Methodology & Sampling Bias Caveats
+
+All tables reflect the **celeb-db.com directory sample**, NOT the general human population:
+
+- Height coverage is skewed toward athletes and models whose official heights are published.
+- Calendar-day concentrations (e.g., January 1 birthdays) partly reflect administrative placeholder dates in public biographical sources.
+- Japanese vs. non-Japanese coverage reflects editorial sourcing (Japan + international Wikidata/Wikipedia records).
+- Small differences between EN and JP counts (e.g., 20,502 vs. 20,459 heights) reflect minor differences in noindex/redirect eligibility between the two language editions.
+
+## Quickstart
+
+```bash
+python3 examples/quick_analysis.py
+```
+
+Or load any CSV directly via Python:
+
+```python
+import pandas as pd
+
+df = pd.read_csv(
+    "https://raw.githubusercontent.com/xxgoldxxgold/celebdb-open-datasets/main/data/en/awards.csv"
+)
+print(df.head())
+```
+
+Also published as structured Data Package metadata in [`datapackage.json`](./datapackage.json).
+
+## License & Attribution
+
+Published under **CC BY-SA 4.0** (matching the upstream CC BY-SA 4.0 source terms documented on [celeb-db.com/en/about/](https://celeb-db.com/en/about/)). Please attribute **celeb-db.com** with a link to the corresponding live dataset page when citing or redistributing.
