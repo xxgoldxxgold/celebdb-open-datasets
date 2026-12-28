@@ -23,7 +23,7 @@ English documentation is in [`README.md`](./README.md).
 | `data/ja/eto.csv` | 12 | 干支別分布（基準日スナップショット） | [干支統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%B9%B2%E6%94%AF/) |
 | `data/ja/zodiac.csv` | 12 | 星座別分布（基準日スナップショット） | [星座統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E6%98%9F%E5%BA%A7/) |
 | `data/ja/born-decades.csv` | 14 | 生まれ年代別分布 1880〜2010年代（基準日スナップショット） | [生まれ年代統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E7%94%9F%E3%81%BE%E3%82%8C%E5%B9%B4%E4%BB%A3/) |
-| `data/ja/eras.csv` | 146 | 明治〜平成の和暦・西暦・2027年満年齢・干支・収録人数対照表 | [元号別早見表](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/) |
+| `data/ja/eras.csv` | 141 | 明治〜平成の和暦・西暦・2027年満年齢・干支・収録人数対照表 | [元号別早見表](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/) |
 | `data/ja/age-milestones.csv` | 10 | 2027年に20歳〜90歳・還暦・古希・喜寿・米寿を迎える存命有名人集計 | [2027年年齢・祝い年](https://celeb-db.com/jp/%E5%B9%B4%E9%BD%A2/) |
 | `data/ja/anniversaries.csv` | 8 | 2027年の新成人・生誕50/100年・没後1/10/20/30/50年集計 | [2027年周年・新成人](https://celeb-db.com/jp/%E5%91%A8%E5%B9%B4/) |
 
