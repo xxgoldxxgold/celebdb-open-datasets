@@ -142,6 +142,9 @@ def stage_files(owner_slug: str) -> Path:
         }
     )
 
+    # Remove datapackage.json from Kaggle resources (Kaggle uploads CSVs cleanly)
+    kaggle_resources = [r for r in kaggle_resources if r["path"].endswith(".csv")]
+
     metadata = {
         "id": f"{owner_slug}/{DATASET_SLUG}",
         "title": "50,811 Celebrities Open Statistics (27 CSVs)",
@@ -237,6 +240,52 @@ def main() -> int:
         except Exception as exc:
             print(f"STATUS_POLL[{i}] waiting: {exc}")
         time.sleep(5)
+
+    # Push file + column descriptions, provenance, and update frequency
+    from kagglesdk.datasets.types.dataset_api_service import ApiUpdateDatasetMetadataRequest
+    from kagglesdk.datasets.types.dataset_types import (
+        DatasetSettings,
+        DatasetSettingsFile,
+        DatasetSettingsFileColumn,
+        SettingsLicense,
+    )
+
+    meta_json = json.loads((stage_dir / "dataset-metadata.json").read_text(encoding="utf-8"))
+    settings = DatasetSettings()
+    settings.title = meta_json["title"]
+    settings.subtitle = meta_json["subtitle"]
+    settings.description = meta_json["description"]
+    settings.is_private = False
+    settings.keywords = meta_json["keywords"]
+    lic = SettingsLicense()
+    lic.name = "CC-BY-SA-4.0"
+    settings.licenses = [lic]
+    settings.expected_update_frequency = "monthly"
+    settings.user_specified_sources = (
+        "celeb-db.com (https://celeb-db.com/en/about/) — multilingual biographical directory "
+        "aggregating 50,811 profiles derived from Wikidata and Wikipedia under CC BY-SA 4.0."
+    )
+    ds_files = []
+    for r in meta_json["resources"]:
+        if not r["path"].endswith(".csv"):
+            continue
+        df = DatasetSettingsFile()
+        df.name = r["path"]
+        df.description = r.get("description", "")
+        df.columns = []
+        for f in r.get("schema", {}).get("fields", []):
+            c = DatasetSettingsFileColumn()
+            c.name = f["name"]
+            c.description = f.get("description", "")
+            df.columns.append(c)
+        ds_files.append(df)
+    settings.data = ds_files
+    upd = ApiUpdateDatasetMetadataRequest()
+    upd.owner_slug = owner_slug
+    upd.dataset_slug = DATASET_SLUG
+    upd.settings = settings
+    with api.build_kaggle_client() as client:
+        client.datasets.dataset_api_client.update_dataset_metadata(upd)
 
     url = f"https://www.kaggle.com/datasets/{ref}"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
