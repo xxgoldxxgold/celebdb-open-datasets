@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync all 15 live CSV statistical datasets from celeb-db/dist and generate datapackage.json."""
+"""Sync all 16 live CSV statistical datasets from celeb-db/dist and generate datapackage.json."""
 from __future__ import annotations
 
 import csv
@@ -21,6 +21,7 @@ DATASETS = [
     ("en/universities.csv", "en/stats/universities/universities.csv", "Celebrity Universities Ranking (EN)", 5),
     ("en/born-decades.csv", "en/stats/born-decades/born-decades.csv", "Celebrity Birth Decades Ranking (EN)", 5),
     ("en/zodiac.csv", "en/stats/zodiac/zodiac.csv", "Celebrity Zodiac Signs Ranking (EN)", 5),
+    ("en/chinese-zodiac.csv", "en/chinese-zodiac/chinese-zodiac.csv", "Celebrity Chinese Zodiac Counts & 2027 Year of the Goat (EN)", 9),
     ("ja/birthdays.csv", "jp/統計/誕生日/birthdays.csv", "有名人の誕生日ランキング（全366日・日本語版）", 6),
     ("ja/deaths.csv", "jp/統計/没年/deaths.csv", "有名人の没年別統計（1989年〜2026年・日本語版）", 5),
     ("ja/death-days.csv", "jp/統計/命日/death-days.csv", "有名人の命日ランキング（全366日・日本語版）", 6),
@@ -51,7 +52,7 @@ def copy_clean_csv(src: Path, dst: Path, expected_cols: int) -> tuple[list[str],
 
 def infer_type(col_name: str) -> str:
     low = col_name.lower()
-    if low in {"rank", "month", "day", "year", "people", "from japan", "median age", "順位", "月", "日", "年", "人数", "うち日本出身", "亡くなった人数", "没年齢の中央値"}:
+    if low in {"rank", "order", "month", "day", "year", "people", "profiles", "japan-origin profiles", "from japan", "median age", "順位", "月", "日", "年", "人数", "うち日本出身", "亡くなった人数", "没年齢の中央値"}:
         return "integer"
     if "%" in col_name or "mean" in low or "平均" in col_name or "割合" in col_name:
         return "number"

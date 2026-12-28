@@ -1,12 +1,12 @@
 # celeb-db Open Statistical Datasets
 
-Clean, machine-readable CSV aggregate datasets derived from [celeb-db.com](https://celeb-db.com/en/) — a multilingual biographical directory covering **50,811 notable people** (as of **2026-12-27**).
+Clean, machine-readable CSV aggregate datasets derived from [celeb-db.com](https://celeb-db.com/en/) — a multilingual biographical directory covering **50,811 notable people** (as of **2026-12-28**).
 
-Live interactive hub: **[celeb-db.com/en/stats/](https://celeb-db.com/en/stats/)** · Japanese hub: **[celeb-db.com/jp/統計/](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/)**
+Live interactive hub: **[celeb-db.com/en/stats/](https://celeb-db.com/en/stats/)** · Japanese hub: **[celeb-db.com/jp/統計/](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/)** · 2027 Hubs: **[Chinese Zodiac (2027 Goat)](https://celeb-db.com/en/chinese-zodiac/)** · **[2027 Age Milestones](https://celeb-db.com/en/age-milestones/)**
 
-## Included Datasets (15 CSVs)
+## Included Datasets (16 CSVs)
 
-### English Directory Datasets (`data/en/`, 10 CSVs)
+### English Directory Datasets (`data/en/`, 11 CSVs)
 
 | File | Rows | Scope | Live Page |
 | --- | ---: | --- | --- |
@@ -20,6 +20,7 @@ Live interactive hub: **[celeb-db.com/en/stats/](https://celeb-db.com/en/stats/)
 | `data/en/universities.csv` | 488 | Alumni directory counts (14,532 profiles) | [University Statistics](https://celeb-db.com/en/stats/universities/) |
 | `data/en/born-decades.csv` | 35 | Birth decade counts (50,635 profiles) | [Birth Decade Statistics](https://celeb-db.com/en/stats/born-decades/) |
 | `data/en/zodiac.csv` | 12 | Western zodiac sign counts (50,217 profiles) | [Zodiac Statistics](https://celeb-db.com/en/stats/zodiac/) |
+| `data/en/chinese-zodiac.csv` | 12 | Chinese zodiac / Eto counts & 2027 Fire Goat breakdown (50,619 profiles) | [Chinese Zodiac Directory](https://celeb-db.com/en/chinese-zodiac/) |
 
 ### Japanese Directory Datasets (`data/ja/`, 5 CSVs)
 
@@ -31,7 +32,7 @@ Live interactive hub: **[celeb-db.com/en/stats/](https://celeb-db.com/en/stats/)
 | `data/ja/heights.csv` | 9 | 10cm階級別の身長分布（20,459名） | [身長統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E8%BA%AB%E9%95%B7/) |
 | `data/ja/awards.csv` | 20 | 主要20賞の受賞・受章者数（3,137名） | [受賞統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%8F%97%E8%B3%9E/) |
 
-Related Japanese reference hub: [Japanese Era Birth-Year & 2027 Age Tables (Meiji–Heisei)](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/). Full Japanese documentation: [`README.ja.md`](./README.ja.md).
+Related 2027 reference hubs: [Japanese Era Birth-Year & 2027 Age Tables (Meiji–Heisei)](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/) · [2027 Age Milestones (JP)](https://celeb-db.com/jp/%E5%B9%B4%E9%BD%A2/) · [2027 Age Milestones (EN)](https://celeb-db.com/en/age-milestones/). Full Japanese documentation: [`README.ja.md`](./README.ja.md).
 
 ## Key Verified Findings (Snapshot: 2026-12-27)
 

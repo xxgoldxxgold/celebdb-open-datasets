@@ -1,12 +1,12 @@
-# celeb-db 公開統計データセット（2026-12-27 版）
+# celeb-db 公開統計データセット（2026-12-28 版）
 
-有名人データベース [celeb-db.com](https://celeb-db.com/jp/)（収録 **50,811名**、2026年12月27日時点）の独自集計から書き出した、機械可読な CSV データセット一式です。
+有名人データベース [celeb-db.com](https://celeb-db.com/jp/)（収録 **50,811名**、2026年12月28日時点）の独自集計から書き出した、機械可読な CSV データセット一式です。
 
-統計ハブ: **[日本語版 統計ページ](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/)** ・ **[英語版 Statistics Hub](https://celeb-db.com/en/stats/)** ・ **[元号別生まれ年・年齢早見表](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/)**
+統計ハブ: **[日本語版 統計ページ](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/)** ・ **[英語版 Statistics Hub](https://celeb-db.com/en/stats/)** ・ **[元号別生まれ年早見表](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/)** ・ **[2027年 年齢・還暦早見表](https://celeb-db.com/jp/%E5%B9%B4%E9%BD%A2/)**
 
 English documentation is in [`README.md`](./README.md).
 
-## 収録データ一覧（全15ファイル）
+## 収録データ一覧（全16ファイル）
 
 ### 日本語版集計（`data/ja/`・5ファイル）
 
@@ -18,7 +18,7 @@ English documentation is in [`README.md`](./README.md).
 | `data/ja/heights.csv` | 9 | 10cm階級別の身長分布・日本出身内訳（20,459名） | [身長統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E8%BA%AB%E9%95%B7/) |
 | `data/ja/awards.csv` | 20 | 主要20賞の受賞・受章者数ランキング（3,137名） | [受賞統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%8F%97%E8%B3%9E/) |
 
-### 英語版集計（`data/en/`・10ファイル）
+### 英語版集計（`data/en/`・11ファイル）
 
 | ファイル | 行数 | 内容 | 公開ページ |
 | --- | ---: | --- | --- |
@@ -32,6 +32,7 @@ English documentation is in [`README.md`](./README.md).
 | `data/en/universities.csv` | 488 | 出身大学別人数（14,532名） | [University Statistics](https://celeb-db.com/en/stats/universities/) |
 | `data/en/born-decades.csv` | 35 | 生まれ年代別人数（50,635名） | [Birth Decade Statistics](https://celeb-db.com/en/stats/born-decades/) |
 | `data/en/zodiac.csv` | 12 | 星座別人数（50,217名） | [Zodiac Statistics](https://celeb-db.com/en/stats/zodiac/) |
+| `data/en/chinese-zodiac.csv` | 12 | 十二支別人数・2027年未年（50,619名） | [Chinese Zodiac Directory](https://celeb-db.com/en/chinese-zodiac/) |
 
 ## 主な集計結果（2026-12-27 時点・実測値）
 

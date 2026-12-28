@@ -3,7 +3,7 @@
   "name": "celebdb-open-datasets",
   "title": "celeb-db.com Open Statistical Datasets",
   "homepage": "https://celeb-db.com/en/stats/",
-  "version": "2026-12-27",
+  "version": "2026-12-28",
   "licenses": [
     {
       "name": "CC-BY-SA-4.0",
@@ -355,6 +355,55 @@
           {
             "name": "Share %",
             "type": "number"
+          },
+          {
+            "name": "Directory URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "en_chinese-zodiac",
+      "path": "data/en/chinese-zodiac.csv",
+      "title": "Celebrity Chinese Zodiac Counts & 2027 Year of the Goat (EN)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 12,
+      "schema": {
+        "fields": [
+          {
+            "name": "Order",
+            "type": "integer"
+          },
+          {
+            "name": "Chinese Zodiac",
+            "type": "string"
+          },
+          {
+            "name": "Also Known As",
+            "type": "string"
+          },
+          {
+            "name": "Japanese Eto",
+            "type": "string"
+          },
+          {
+            "name": "Profiles",
+            "type": "integer"
+          },
+          {
+            "name": "Japan-Origin Profiles",
+            "type": "integer"
+          },
+          {
+            "name": "Share %",
+            "type": "number"
+          },
+          {
+            "name": "Recent Birth Years",
+            "type": "string"
           },
           {
             "name": "Directory URL",
