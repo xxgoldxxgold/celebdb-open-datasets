@@ -413,6 +413,92 @@
       }
     },
     {
+      "name": "en_age-milestones",
+      "path": "data/en/age-milestones.csv",
+      "title": "2027 Celebrity Age Milestones — Living Profiles Turning 20 to 90 (EN)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 8,
+      "schema": {
+        "fields": [
+          {
+            "name": "Target Year",
+            "type": "integer"
+          },
+          {
+            "name": "Age",
+            "type": "integer"
+          },
+          {
+            "name": "Milestone",
+            "type": "string"
+          },
+          {
+            "name": "Birth Year",
+            "type": "string"
+          },
+          {
+            "name": "Living Profiles",
+            "type": "integer"
+          },
+          {
+            "name": "Japan-Origin Profiles",
+            "type": "integer"
+          },
+          {
+            "name": "Directory URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "en_anniversaries",
+      "path": "data/en/anniversaries.csv",
+      "title": "2027 Celebrity Birth & Death Anniversaries Summary (EN)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 7,
+      "schema": {
+        "fields": [
+          {
+            "name": "Target Year",
+            "type": "integer"
+          },
+          {
+            "name": "Kind",
+            "type": "string"
+          },
+          {
+            "name": "Years",
+            "type": "integer"
+          },
+          {
+            "name": "Reference Year",
+            "type": "integer"
+          },
+          {
+            "name": "Milestone",
+            "type": "string"
+          },
+          {
+            "name": "Profiles",
+            "type": "integer"
+          },
+          {
+            "name": "Japan-Origin Profiles",
+            "type": "integer"
+          },
+          {
+            "name": "Directory URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
       "name": "ja_birthdays",
       "path": "data/ja/birthdays.csv",
       "title": "有名人の誕生日ランキング（全366日・日本語版）",
@@ -783,6 +869,141 @@
           {
             "name": "割合%",
             "type": "number"
+          },
+          {
+            "name": "一覧URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ja_eras",
+      "path": "data/ja/eras.csv",
+      "title": "元号別（明治〜平成）和暦・西暦・満年齢早見表（日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 141,
+      "schema": {
+        "fields": [
+          {
+            "name": "元号",
+            "type": "string"
+          },
+          {
+            "name": "和暦",
+            "type": "string"
+          },
+          {
+            "name": "西暦",
+            "type": "integer"
+          },
+          {
+            "name": "2027年満年齢",
+            "type": "string"
+          },
+          {
+            "name": "干支",
+            "type": "string"
+          },
+          {
+            "name": "収録人数",
+            "type": "integer"
+          },
+          {
+            "name": "一覧URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ja_age-milestones",
+      "path": "data/ja/age-milestones.csv",
+      "title": "2027年の年齢・還暦・祝い年別 存命有名人集計（日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 10,
+      "schema": {
+        "fields": [
+          {
+            "name": "対象年",
+            "type": "integer"
+          },
+          {
+            "name": "満年齢",
+            "type": "integer"
+          },
+          {
+            "name": "祝い年・節目",
+            "type": "string"
+          },
+          {
+            "name": "生まれ年",
+            "type": "string"
+          },
+          {
+            "name": "和暦",
+            "type": "string"
+          },
+          {
+            "name": "干支",
+            "type": "string"
+          },
+          {
+            "name": "存命人数",
+            "type": "integer"
+          },
+          {
+            "name": "うち日本出身",
+            "type": "integer"
+          },
+          {
+            "name": "一覧URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ja_anniversaries",
+      "path": "data/ja/anniversaries.csv",
+      "title": "2027年の生誕周年・没後周年・新成人集計（日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 8,
+      "schema": {
+        "fields": [
+          {
+            "name": "対象年",
+            "type": "integer"
+          },
+          {
+            "name": "区分",
+            "type": "string"
+          },
+          {
+            "name": "年数",
+            "type": "integer"
+          },
+          {
+            "name": "基準年",
+            "type": "integer"
+          },
+          {
+            "name": "節目",
+            "type": "string"
+          },
+          {
+            "name": "人数",
+            "type": "integer"
+          },
+          {
+            "name": "うち日本出身",
+            "type": "integer"
           },
           {
             "name": "一覧URL",

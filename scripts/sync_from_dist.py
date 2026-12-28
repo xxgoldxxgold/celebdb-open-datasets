@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync all 22 live CSV statistical datasets from celeb-db/dist and generate datapackage.json."""
+"""Sync all 27 live CSV statistical datasets from celeb-db/dist and generate datapackage.json."""
 from __future__ import annotations
 
 import csv
@@ -22,6 +22,8 @@ DATASETS = [
     ("en/born-decades.csv", "en/stats/born-decades/born-decades.csv", "Celebrity Birth Decades Ranking (EN)", 5),
     ("en/zodiac.csv", "en/stats/zodiac/zodiac.csv", "Celebrity Zodiac Signs Ranking (EN)", 5),
     ("en/chinese-zodiac.csv", "en/chinese-zodiac/chinese-zodiac.csv", "Celebrity Chinese Zodiac Counts & 2027 Year of the Goat (EN)", 9),
+    ("en/age-milestones.csv", "en/age-milestones/age-milestones.csv", "2027 Celebrity Age Milestones — Living Profiles Turning 20 to 90 (EN)", 7),
+    ("en/anniversaries.csv", "en/anniversaries/anniversaries.csv", "2027 Celebrity Birth & Death Anniversaries Summary (EN)", 8),
     ("ja/birthdays.csv", "jp/統計/誕生日/birthdays.csv", "有名人の誕生日ランキング（全366日・日本語版）", 6),
     ("ja/deaths.csv", "jp/統計/没年/deaths.csv", "有名人の没年別統計（1989年〜2026年・日本語版）", 5),
     ("ja/death-days.csv", "jp/統計/命日/death-days.csv", "有名人の命日ランキング（全366日・日本語版）", 6),
@@ -33,6 +35,9 @@ DATASETS = [
     ("ja/eto.csv", "jp/統計/干支/eto.csv", "有名人の干支別分布（日本語版）", 5),
     ("ja/zodiac.csv", "jp/統計/星座/zodiac.csv", "有名人の星座別分布（日本語版）", 5),
     ("ja/born-decades.csv", "jp/統計/生まれ年代/born-decades.csv", "有名人の生まれ年代別分布（日本語版）", 5),
+    ("ja/eras.csv", "jp/元号/eras.csv", "元号別（明治〜平成）和暦・西暦・満年齢早見表（日本語版）", 7),
+    ("ja/age-milestones.csv", "jp/年齢/age-milestones.csv", "2027年の年齢・還暦・祝い年別 存命有名人集計（日本語版）", 9),
+    ("ja/anniversaries.csv", "jp/周年/anniversaries.csv", "2027年の生誕周年・没後周年・新成人集計（日本語版）", 8),
 ]
 
 
@@ -58,7 +63,7 @@ def copy_clean_csv(src: Path, dst: Path, expected_cols: int) -> tuple[list[str],
 
 def infer_type(col_name: str) -> str:
     low = col_name.lower()
-    if low in {"rank", "order", "month", "day", "year", "people", "profiles", "japan-origin profiles", "from japan", "median age", "順位", "月", "日", "年", "人数", "うち日本出身", "亡くなった人数", "没年齢の中央値"}:
+    if low in {"rank", "order", "month", "day", "year", "people", "profiles", "living profiles", "japan-origin profiles", "from japan", "median age", "target year", "age", "years", "reference year", "順位", "月", "日", "年", "西暦", "対象年", "満年齢", "年数", "基準年", "人数", "収録人数", "存命人数", "うち日本出身", "亡くなった人数", "没年齢の中央値"}:
         return "integer"
     if "%" in col_name or "mean" in low or "平均" in col_name or "割合" in col_name:
         return "number"

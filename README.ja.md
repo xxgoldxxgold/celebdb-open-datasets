@@ -2,13 +2,13 @@
 
 有名人データベース [celeb-db.com](https://celeb-db.com/jp/)（収録 **50,811名**、2026年12月28日時点）の独自集計から書き出した、機械可読な CSV データセット一式です。
 
-統計ハブ: **[日本語版 統計ページ](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/)** ・ **[英語版 Statistics Hub](https://celeb-db.com/en/stats/)** ・ **[元号別生まれ年早見表](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/)** ・ **[2027年 年齢・還暦早見表](https://celeb-db.com/jp/%E5%B9%B4%E9%BD%A2/)**
+統計ハブ: **[日本語版 統計ページ](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/)** ・ **[英語版 Statistics Hub](https://celeb-db.com/en/stats/)** ・ **[元号別生まれ年早見表](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/)** ・ **[2027年 年齢・還暦早見表](https://celeb-db.com/jp/%E5%B9%B4%E9%BD%A2/)** ・ **[2027年 生誕・没後周年・新成人](https://celeb-db.com/jp/%E5%91%A8%E5%B9%B4/)**
 
 English documentation is in [`README.md`](./README.md).
 
-## 収録データ一覧（全22ファイル）
+## 収録データ一覧（全27ファイル）
 
-### 日本語版集計（`data/ja/`・11ファイル）
+### 日本語版集計（`data/ja/`・14ファイル）
 
 | ファイル | 行数 | 内容 | 公開ページ |
 | --- | ---: | --- | --- |
@@ -23,8 +23,11 @@ English documentation is in [`README.md`](./README.md).
 | `data/ja/eto.csv` | 12 | 干支別分布（基準日スナップショット） | [干支統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%B9%B2%E6%94%AF/) |
 | `data/ja/zodiac.csv` | 12 | 星座別分布（基準日スナップショット） | [星座統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E6%98%9F%E5%BA%A7/) |
 | `data/ja/born-decades.csv` | 14 | 生まれ年代別分布 1880〜2010年代（基準日スナップショット） | [生まれ年代統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E7%94%9F%E3%81%BE%E3%82%8C%E5%B9%B4%E4%BB%A3/) |
+| `data/ja/eras.csv` | 146 | 明治〜平成の和暦・西暦・2027年満年齢・干支・収録人数対照表 | [元号別早見表](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/) |
+| `data/ja/age-milestones.csv` | 10 | 2027年に20歳〜90歳・還暦・古希・喜寿・米寿を迎える存命有名人集計 | [2027年年齢・祝い年](https://celeb-db.com/jp/%E5%B9%B4%E9%BD%A2/) |
+| `data/ja/anniversaries.csv` | 8 | 2027年の新成人・生誕50/100年・没後1/10/20/30/50年集計 | [2027年周年・新成人](https://celeb-db.com/jp/%E5%91%A8%E5%B9%B4/) |
 
-### 英語版集計（`data/en/`・11ファイル）
+### 英語版集計（`data/en/`・13ファイル）
 
 | ファイル | 行数 | 内容 | 公開ページ |
 | --- | ---: | --- | --- |
@@ -39,6 +42,8 @@ English documentation is in [`README.md`](./README.md).
 | `data/en/born-decades.csv` | 35 | 生まれ年代別人数（50,635名） | [Birth Decade Statistics](https://celeb-db.com/en/stats/born-decades/) |
 | `data/en/zodiac.csv` | 12 | 星座別人数（50,217名） | [Zodiac Statistics](https://celeb-db.com/en/stats/zodiac/) |
 | `data/en/chinese-zodiac.csv` | 12 | 十二支別人数・2027年未年（50,619名） | [Chinese Zodiac Directory](https://celeb-db.com/en/chinese-zodiac/) |
+| `data/en/age-milestones.csv` | 8 | 2027年に20〜90歳を迎える存命有名人集計 | [2027 Age Milestones](https://celeb-db.com/en/age-milestones/) |
+| `data/en/anniversaries.csv` | 7 | 2027年の生誕50/100年・没後1/10/20/30/50年集計 | [2027 Anniversaries](https://celeb-db.com/en/anniversaries/) |
 
 ## 主な集計結果（2026-12-27 時点・実測値）
 

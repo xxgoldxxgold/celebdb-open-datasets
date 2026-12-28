@@ -2,11 +2,11 @@
 
 Clean, machine-readable CSV aggregate datasets derived from [celeb-db.com](https://celeb-db.com/en/) — a multilingual biographical directory covering **50,811 notable people** (as of **2026-12-28**).
 
-Live interactive hub: **[celeb-db.com/en/stats/](https://celeb-db.com/en/stats/)** · Japanese hub: **[celeb-db.com/jp/統計/](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/)** · 2027 Hubs: **[Chinese Zodiac (2027 Goat)](https://celeb-db.com/en/chinese-zodiac/)** · **[2027 Age Milestones](https://celeb-db.com/en/age-milestones/)**
+Live interactive hub: **[celeb-db.com/en/stats/](https://celeb-db.com/en/stats/)** · Japanese hub: **[celeb-db.com/jp/統計/](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/)** · 2027 Hubs: **[Chinese Zodiac (2027 Goat)](https://celeb-db.com/en/chinese-zodiac/)** · **[2027 Age Milestones](https://celeb-db.com/en/age-milestones/)** · **[2027 Anniversaries](https://celeb-db.com/en/anniversaries/)**
 
-## Included Datasets (22 CSVs)
+## Included Datasets (27 CSVs)
 
-### English Directory Datasets (`data/en/`, 11 CSVs)
+### English Directory Datasets (`data/en/`, 13 CSVs)
 
 | File | Rows | Scope | Live Page |
 | --- | ---: | --- | --- |
@@ -21,8 +21,10 @@ Live interactive hub: **[celeb-db.com/en/stats/](https://celeb-db.com/en/stats/)
 | `data/en/born-decades.csv` | 35 | Birth decade counts (50,635 profiles) | [Birth Decade Statistics](https://celeb-db.com/en/stats/born-decades/) |
 | `data/en/zodiac.csv` | 12 | Western zodiac sign counts (50,217 profiles) | [Zodiac Statistics](https://celeb-db.com/en/stats/zodiac/) |
 | `data/en/chinese-zodiac.csv` | 12 | Chinese zodiac / Eto counts & 2027 Fire Goat breakdown (50,619 profiles) | [Chinese Zodiac Directory](https://celeb-db.com/en/chinese-zodiac/) |
+| `data/en/age-milestones.csv` | 8 | Living profiles turning 20, 30, 40, 50, 60 (Kanreki), 70, 80, 90 in 2027 | [2027 Age Milestones](https://celeb-db.com/en/age-milestones/) |
+| `data/en/anniversaries.csv` | 7 | 2027 centennials, 50th birth & 1st/10th/20th/30th/50th death anniversaries | [2027 Anniversaries](https://celeb-db.com/en/anniversaries/) |
 
-### Japanese Directory Datasets (`data/ja/`, 11 CSVs)
+### Japanese Directory Datasets (`data/ja/`, 14 CSVs)
 
 | File | Rows | Scope | Live Page |
 | --- | ---: | --- | --- |
@@ -37,6 +39,9 @@ Live interactive hub: **[celeb-db.com/en/stats/](https://celeb-db.com/en/stats/)
 | `data/ja/eto.csv` | 12 | 干支別分布（基準日スナップショット） | [干支統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%B9%B2%E6%94%AF/) |
 | `data/ja/zodiac.csv` | 12 | 星座別分布（基準日スナップショット） | [星座統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E6%98%9F%E5%BA%A7/) |
 | `data/ja/born-decades.csv` | 14 | 生まれ年代別分布 1880〜2010年代（基準日スナップショット） | [生まれ年代統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E7%94%9F%E3%81%BE%E3%82%8C%E5%B9%B4%E4%BB%A3/) |
+| `data/ja/eras.csv` | 146 | 明治〜平成の和暦・西暦・2027年満年齢・干支・収録人数対照表 | [元号別早見表](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/) |
+| `data/ja/age-milestones.csv` | 10 | 2027年に20歳〜90歳・還暦・古希・喜寿・米寿を迎える存命有名人集計 | [2027年年齢・祝い年](https://celeb-db.com/jp/%E5%B9%B4%E9%BD%A2/) |
+| `data/ja/anniversaries.csv` | 8 | 2027年の新成人・生誕50/100年・没後1/10/20/30/50年集計 | [2027年周年・新成人](https://celeb-db.com/jp/%E5%91%A8%E5%B9%B4/) |
 
 Related 2027 reference hubs: [Japanese Era Birth-Year & 2027 Age Tables (Meiji–Heisei)](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/) · [2027 Age Milestones (JP)](https://celeb-db.com/jp/%E5%B9%B4%E9%BD%A2/) · [2027 Age Milestones (EN)](https://celeb-db.com/en/age-milestones/). Full Japanese documentation: [`README.ja.md`](./README.ja.md).
 
