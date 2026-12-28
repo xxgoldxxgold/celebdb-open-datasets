@@ -592,6 +592,204 @@
           }
         ]
       }
+    },
+    {
+      "name": "ja_prefectures",
+      "path": "data/ja/prefectures.csv",
+      "title": "日本出身有名人の都道府県別ランキング（上位30・日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 30,
+      "schema": {
+        "fields": [
+          {
+            "name": "順位",
+            "type": "integer"
+          },
+          {
+            "name": "都道府県",
+            "type": "string"
+          },
+          {
+            "name": "人数",
+            "type": "integer"
+          },
+          {
+            "name": "割合%",
+            "type": "number"
+          },
+          {
+            "name": "一覧URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ja_universities",
+      "path": "data/ja/universities.csv",
+      "title": "有名人の出身大学ランキング（上位30・日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 30,
+      "schema": {
+        "fields": [
+          {
+            "name": "順位",
+            "type": "integer"
+          },
+          {
+            "name": "大学",
+            "type": "string"
+          },
+          {
+            "name": "人数",
+            "type": "integer"
+          },
+          {
+            "name": "割合%",
+            "type": "number"
+          },
+          {
+            "name": "一覧URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ja_occupations",
+      "path": "data/ja/occupations.csv",
+      "title": "有名人の職業別ランキング（上位30・日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 30,
+      "schema": {
+        "fields": [
+          {
+            "name": "順位",
+            "type": "integer"
+          },
+          {
+            "name": "職業",
+            "type": "string"
+          },
+          {
+            "name": "人数",
+            "type": "integer"
+          },
+          {
+            "name": "割合%",
+            "type": "number"
+          },
+          {
+            "name": "一覧URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ja_eto",
+      "path": "data/ja/eto.csv",
+      "title": "有名人の干支別分布（日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 12,
+      "schema": {
+        "fields": [
+          {
+            "name": "順位",
+            "type": "integer"
+          },
+          {
+            "name": "干支",
+            "type": "string"
+          },
+          {
+            "name": "人数",
+            "type": "integer"
+          },
+          {
+            "name": "割合%",
+            "type": "number"
+          },
+          {
+            "name": "一覧URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ja_zodiac",
+      "path": "data/ja/zodiac.csv",
+      "title": "有名人の星座別分布（日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 12,
+      "schema": {
+        "fields": [
+          {
+            "name": "順位",
+            "type": "integer"
+          },
+          {
+            "name": "星座",
+            "type": "string"
+          },
+          {
+            "name": "人数",
+            "type": "integer"
+          },
+          {
+            "name": "割合%",
+            "type": "number"
+          },
+          {
+            "name": "一覧URL",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ja_born-decades",
+      "path": "data/ja/born-decades.csv",
+      "title": "有名人の生まれ年代別分布（日本語版）",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rows": 14,
+      "schema": {
+        "fields": [
+          {
+            "name": "順位",
+            "type": "integer"
+          },
+          {
+            "name": "生まれ年代",
+            "type": "string"
+          },
+          {
+            "name": "人数",
+            "type": "integer"
+          },
+          {
+            "name": "割合%",
+            "type": "number"
+          },
+          {
+            "name": "一覧URL",
+            "type": "string"
+          }
+        ]
+      }
     }
   ]
 }

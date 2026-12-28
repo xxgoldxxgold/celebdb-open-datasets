@@ -4,7 +4,7 @@ Clean, machine-readable CSV aggregate datasets derived from [celeb-db.com](https
 
 Live interactive hub: **[celeb-db.com/en/stats/](https://celeb-db.com/en/stats/)** · Japanese hub: **[celeb-db.com/jp/統計/](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/)** · 2027 Hubs: **[Chinese Zodiac (2027 Goat)](https://celeb-db.com/en/chinese-zodiac/)** · **[2027 Age Milestones](https://celeb-db.com/en/age-milestones/)**
 
-## Included Datasets (16 CSVs)
+## Included Datasets (22 CSVs)
 
 ### English Directory Datasets (`data/en/`, 11 CSVs)
 
@@ -22,15 +22,21 @@ Live interactive hub: **[celeb-db.com/en/stats/](https://celeb-db.com/en/stats/)
 | `data/en/zodiac.csv` | 12 | Western zodiac sign counts (50,217 profiles) | [Zodiac Statistics](https://celeb-db.com/en/stats/zodiac/) |
 | `data/en/chinese-zodiac.csv` | 12 | Chinese zodiac / Eto counts & 2027 Fire Goat breakdown (50,619 profiles) | [Chinese Zodiac Directory](https://celeb-db.com/en/chinese-zodiac/) |
 
-### Japanese Directory Datasets (`data/ja/`, 5 CSVs)
+### Japanese Directory Datasets (`data/ja/`, 11 CSVs)
 
 | File | Rows | Scope | Live Page |
 | --- | ---: | --- | --- |
 | `data/ja/birthdays.csv` | 366 | 全366日の誕生日ランキング（50,058名） | [誕生日統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E8%AA%95%E7%94%9F%E6%97%A5/) |
-| `data/ja/deaths.csv` | 38 | 1989〜2026年の没年別統計（5,201名） | [没年統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E6%B2%A1%E5%B9%B4/) |
-| `data/ja/death-days.csv` | 366 | 全366日の命日ランキング（7,634名） | [命日統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%91%BD%E6%97%A5/) |
+| `data/ja/deaths.csv` | 38 | 1989〜2026年の没年別統計（5,202名） | [没年統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E6%B2%A1%E5%B9%B4/) |
+| `data/ja/death-days.csv` | 366 | 全366日の命日ランキング（7,635名） | [命日統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%91%BD%E6%97%A5/) |
 | `data/ja/heights.csv` | 9 | 10cm階級別の身長分布（20,459名） | [身長統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E8%BA%AB%E9%95%B7/) |
 | `data/ja/awards.csv` | 20 | 主要20賞の受賞・受章者数（3,137名） | [受賞統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%8F%97%E8%B3%9E/) |
+| `data/ja/prefectures.csv` | 30 | 日本出身有名人の都道府県別上位30（基準日スナップショット） | [出身地統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%87%BA%E8%BA%AB%E5%9C%B0/) |
+| `data/ja/universities.csv` | 30 | 出身大学ランキング上位30（基準日スナップショット） | [出身大学統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%87%BA%E8%BA%AB%E5%A4%A7%E5%AD%A6/) |
+| `data/ja/occupations.csv` | 30 | 職業別ランキング上位30（基準日スナップショット） | [職業統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E8%81%B7%E6%A5%AD/) |
+| `data/ja/eto.csv` | 12 | 干支別分布（基準日スナップショット） | [干支統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%B9%B2%E6%94%AF/) |
+| `data/ja/zodiac.csv` | 12 | 星座別分布（基準日スナップショット） | [星座統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E6%98%9F%E5%BA%A7/) |
+| `data/ja/born-decades.csv` | 14 | 生まれ年代別分布 1880〜2010年代（基準日スナップショット） | [生まれ年代統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E7%94%9F%E3%81%BE%E3%82%8C%E5%B9%B4%E4%BB%A3/) |
 
 Related 2027 reference hubs: [Japanese Era Birth-Year & 2027 Age Tables (Meiji–Heisei)](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/) · [2027 Age Milestones (JP)](https://celeb-db.com/jp/%E5%B9%B4%E9%BD%A2/) · [2027 Age Milestones (EN)](https://celeb-db.com/en/age-milestones/). Full Japanese documentation: [`README.ja.md`](./README.ja.md).
 

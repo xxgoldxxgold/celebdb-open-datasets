@@ -6,17 +6,23 @@
 
 English documentation is in [`README.md`](./README.md).
 
-## 収録データ一覧（全16ファイル）
+## 収録データ一覧（全22ファイル）
 
-### 日本語版集計（`data/ja/`・5ファイル）
+### 日本語版集計（`data/ja/`・11ファイル）
 
 | ファイル | 行数 | 内容 | 公開ページ |
 | --- | ---: | --- | --- |
 | `data/ja/birthdays.csv` | 366 | 全366日の誕生日ランキング（50,058名） | [誕生日統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E8%AA%95%E7%94%9F%E6%97%A5/) |
-| `data/ja/deaths.csv` | 38 | 1989〜2026年の没年別統計（5,201名） | [没年統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E6%B2%A1%E5%B9%B4/) |
-| `data/ja/death-days.csv` | 366 | 全366日の命日ランキング（7,634名） | [命日統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%91%BD%E6%97%A5/) |
+| `data/ja/deaths.csv` | 38 | 1989〜2026年の没年別統計（5,202名） | [没年統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E6%B2%A1%E5%B9%B4/) |
+| `data/ja/death-days.csv` | 366 | 全366日の命日ランキング（7,635名） | [命日統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%91%BD%E6%97%A5/) |
 | `data/ja/heights.csv` | 9 | 10cm階級別の身長分布・日本出身内訳（20,459名） | [身長統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E8%BA%AB%E9%95%B7/) |
 | `data/ja/awards.csv` | 20 | 主要20賞の受賞・受章者数ランキング（3,137名） | [受賞統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%8F%97%E8%B3%9E/) |
+| `data/ja/prefectures.csv` | 30 | 日本出身有名人の都道府県別上位30（基準日スナップショット） | [出身地統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%87%BA%E8%BA%AB%E5%9C%B0/) |
+| `data/ja/universities.csv` | 30 | 出身大学ランキング上位30（基準日スナップショット） | [出身大学統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%87%BA%E8%BA%AB%E5%A4%A7%E5%AD%A6/) |
+| `data/ja/occupations.csv` | 30 | 職業別ランキング上位30（基準日スナップショット） | [職業統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E8%81%B7%E6%A5%AD/) |
+| `data/ja/eto.csv` | 12 | 干支別分布（基準日スナップショット） | [干支統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E5%B9%B2%E6%94%AF/) |
+| `data/ja/zodiac.csv` | 12 | 星座別分布（基準日スナップショット） | [星座統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E6%98%9F%E5%BA%A7/) |
+| `data/ja/born-decades.csv` | 14 | 生まれ年代別分布 1880〜2010年代（基準日スナップショット） | [生まれ年代統計](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/%E7%94%9F%E3%81%BE%E3%82%8C%E5%B9%B4%E4%BB%A3/) |
 
 ### 英語版集計（`data/en/`・11ファイル）
 

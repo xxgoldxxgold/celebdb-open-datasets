@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync all 16 live CSV statistical datasets from celeb-db/dist and generate datapackage.json."""
+"""Sync all 22 live CSV statistical datasets from celeb-db/dist and generate datapackage.json."""
 from __future__ import annotations
 
 import csv
@@ -27,6 +27,12 @@ DATASETS = [
     ("ja/death-days.csv", "jp/統計/命日/death-days.csv", "有名人の命日ランキング（全366日・日本語版）", 6),
     ("ja/heights.csv", "jp/統計/身長/heights.csv", "有名人の身長階級別統計（日本語版）", 6),
     ("ja/awards.csv", "jp/統計/受賞/awards.csv", "有名人の主要賞別受賞者数ランキング（20賞・日本語版）", 6),
+    ("ja/prefectures.csv", "jp/統計/出身地/prefectures.csv", "日本出身有名人の都道府県別ランキング（上位30・日本語版）", 5),
+    ("ja/universities.csv", "jp/統計/出身大学/universities.csv", "有名人の出身大学ランキング（上位30・日本語版）", 5),
+    ("ja/occupations.csv", "jp/統計/職業/occupations.csv", "有名人の職業別ランキング（上位30・日本語版）", 5),
+    ("ja/eto.csv", "jp/統計/干支/eto.csv", "有名人の干支別分布（日本語版）", 5),
+    ("ja/zodiac.csv", "jp/統計/星座/zodiac.csv", "有名人の星座別分布（日本語版）", 5),
+    ("ja/born-decades.csv", "jp/統計/生まれ年代/born-decades.csv", "有名人の生まれ年代別分布（日本語版）", 5),
 ]
 
 
