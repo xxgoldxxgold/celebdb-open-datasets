@@ -3,7 +3,7 @@
   "name": "celebdb-open-datasets",
   "title": "celeb-db.com Open Statistical Datasets",
   "homepage": "https://celeb-db.com/en/stats/",
-  "version": "2026-12-28",
+  "version": "2026-12-30",
   "licenses": [
     {
       "name": "CC-BY-SA-4.0",
@@ -238,7 +238,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 443,
+      "rows": 445,
       "schema": {
         "fields": [
           {
@@ -271,7 +271,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 488,
+      "rows": 489,
       "schema": {
         "fields": [
           {
@@ -884,7 +884,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 141,
+      "rows": 142,
       "schema": {
         "fields": [
           {
