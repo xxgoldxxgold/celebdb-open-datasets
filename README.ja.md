@@ -2,7 +2,7 @@
 
 有名人データベース [celeb-db.com](https://celeb-db.com/jp/)（収録 **50,811名**、2026年12月28日時点）の独自集計から書き出した、機械可読な CSV データセット一式です。
 
-統計ハブ: **[日本語版 統計ページ](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/)** ・ **[英語版 Statistics Hub](https://celeb-db.com/en/stats/)** ・ **[簡体字中国語版（10,000名）](https://celeb-db.com/zh/%E7%BB%9F%E8%AE%A1/)** ・ **[Kaggle 公開データセット](https://www.kaggle.com/datasets/ryohase3/celeb-db-open-statistical-datasets)** ・ **[同じ有名人検索](https://celeb-db.com/jp/%E5%90%8C%E3%81%98%E6%9C%89%E5%90%8D%E4%BA%BA/)** ・ **[元号別生まれ年早見表](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/)** ・ **[2027年 年齢・還暦早見表](https://celeb-db.com/jp/%E5%B9%B4%E9%BD%A2/)** ・ **[2027年 生誕・没後周年・新成人](https://celeb-db.com/jp/%E5%91%A8%E5%B9%B4/)**
+統計ハブ: **[日本語版 統計ページ](https://celeb-db.com/jp/%E7%B5%B1%E8%A8%88/)** ・ **[英語版 Statistics Hub](https://celeb-db.com/en/stats/)** ・ **[簡体字中国語版（20,000名）](https://celeb-db.com/zh/%E7%BB%9F%E8%AE%A1/)** ・ **[Kaggle 公開データセット](https://www.kaggle.com/datasets/ryohase3/celeb-db-open-statistical-datasets)** ・ **[同じ有名人検索](https://celeb-db.com/jp/%E5%90%8C%E3%81%98%E6%9C%89%E5%90%8D%E4%BA%BA/)** ・ **[元号別生まれ年早見表](https://celeb-db.com/jp/%E5%85%83%E5%8F%B7/)** ・ **[2027年 年齢・還暦早見表](https://celeb-db.com/jp/%E5%B9%B4%E9%BD%A2/)** ・ **[2027年 生誕・没後周年・新成人](https://celeb-db.com/jp/%E5%91%A8%E5%B9%B4/)**
 
 English documentation is in [`README.md`](./README.md).
 

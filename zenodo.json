@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "title": "celeb-db.com Open Statistical Datasets: 27 Clean CC BY-SA 4.0 CSV Tables from 50,811 Notable People",
+    "upload_type": "dataset",
+    "description": "<p>Clean, machine-readable CSV aggregate statistical datasets derived from <a href=\"https://celeb-db.com/en/stats/\">celeb-db.com</a>, a multilingual biographical directory covering 50,811 notable people across English, Japanese, and Simplified Chinese (20,000 profiles).</p><p>The archive contains 27 UTF-8 CSV files (13 English tables and 14 Japanese tables) plus Frictionless Data Package metadata (<code>datapackage.json</code>) and citation metadata (<code>CITATION.cff</code>), covering 366-day birthday rankings, 366-day death anniversaries, yearly deaths (1989–2026), 10 cm height distributions, major 20 international and Japanese awards, countries, occupations, universities, birth decades, Western and Chinese zodiac distributions (including 2027 Year of the Goat), 2027 age milestones and anniversaries, and Japanese era tables (Meiji–Heisei).</p><p>All counts reflect the celeb-db.com biographical directory sample (sourced from Wikidata and Wikipedia under CC BY-SA 4.0) with explicit sampling-bias disclosures included in the documentation.</p>",
+    "creators": [
+      {
+        "name": "celeb-db.com",
+        "affiliation": "celeb-db.com"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-sa-4.0",
+    "language": "eng",
+    "version": "2026.12.29",
+    "keywords": [
+      "open data",
+      "biographical statistics",
+      "demographics",
+      "csv",
+      "japan",
+      "wikidata",
+      "celebrity heights",
+      "birthdays",
+      "awards"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://celeb-db.com/en/stats/",
+        "relation": "isDerivedFrom",
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "https://github.com/xxgoldxxgold/celebdb-open-datasets",
+        "relation": "isSupplementTo",
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "https://www.kaggle.com/datasets/ryohase3/celeb-db-open-statistical-datasets",
+        "relation": "isIdenticalTo",
+        "resource_type": "dataset"
+      }
+    ]
+  }
+}
