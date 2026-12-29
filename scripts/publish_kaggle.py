@@ -73,12 +73,18 @@ def build_description(readme_text: str) -> str:
     desc = desc.replace("(`data/ja/`, 14 CSVs)", "(`ja_*.csv`, 14 CSVs)")
     extra = (
         "\n\n## Additional Live Resources on celeb-db.com\n\n"
-        "- **Interactive Celebrity Match Finder (49,354 profiles)**: "
+        "- **Interactive Celebrity Match Finder (49,565+ profiles)**: "
         "[celeb-db.com/en/celebrity-match/](https://celeb-db.com/en/celebrity-match/) · "
-        "[日本語版](https://celeb-db.com/jp/%E5%90%8C%E3%81%98%E6%9C%89%E5%90%8D%E4%BA%BA/)\n"
+        "[日本語版](https://celeb-db.com/jp/%E5%90%8C%E3%81%98%E6%9C%89%E5%90%8D%E4%BA%BA/) · "
+        "[简体中文版](https://celeb-db.com/zh/%E5%90%8C%E6%AC%BE%E5%90%8D%E4%BA%BA/)\n"
+        "- **Long-form Biographical Features (1,000 JP + 1,000 EN + 862 ZH stories)**: "
+        "[EN Stories](https://celeb-db.com/en/story/) · "
+        "[日本語の読み物](https://celeb-db.com/jp/%E8%AA%AD%E3%81%BF%E7%89%A9/) · "
+        "[人物故事](https://celeb-db.com/zh/%E6%95%85%E4%BA%8B/)\n"
         "- **Daily Atom Feeds**: "
         "[EN Feed](https://celeb-db.com/en/feed.xml) · "
-        "[JP Feed](https://celeb-db.com/jp/feed.xml)\n"
+        "[JP Feed](https://celeb-db.com/jp/feed.xml) · "
+        "[ZH Feed](https://celeb-db.com/zh/feed.xml)\n"
         "- **GitHub Mirror & Citation Metadata (`CITATION.cff`, `datapackage.json`)**: "
         "[github.com/xxgoldxxgold/celebdb-open-datasets](https://github.com/xxgoldxxgold/celebdb-open-datasets)\n"
     )
@@ -147,7 +153,7 @@ def stage_files(owner_slug: str) -> Path:
 
     metadata = {
         "id": f"{owner_slug}/{DATASET_SLUG}",
-        "title": "50,811 Celebrities Open Statistics (27 CSVs)",
+        "title": "50,911 Celebrities Open Statistics (27 CSVs)",
         "subtitle": "27 clean CC BY-SA 4.0 CSV aggregate datasets from celeb-db.com",
         "description": build_description(readme),
         "isPrivate": False,
@@ -263,7 +269,7 @@ def main() -> int:
     settings.expected_update_frequency = "monthly"
     settings.user_specified_sources = (
         "celeb-db.com (https://celeb-db.com/en/about/) — multilingual biographical directory "
-        "aggregating 50,811 profiles derived from Wikidata and Wikipedia under CC BY-SA 4.0."
+        "aggregating 50,911 profiles derived from Wikidata and Wikipedia under CC BY-SA 4.0."
     )
     ds_files = []
     for r in meta_json["resources"]:

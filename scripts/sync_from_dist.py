@@ -90,6 +90,13 @@ def main() -> None:
         })
         print(f"Synced data/{rel_dst} ({nrows} rows, {len(hdr)} cols)")
 
+    profile_count = "50,911"
+    idx_en = CELEBDB_DIST / "assets" / "index-en.json"
+    if idx_en.is_file():
+        try:
+            profile_count = f"{len(json.loads(idx_en.read_text(encoding='utf-8'))):,}"
+        except Exception:
+            pass
     pkg = {
         "profile": "tabular-data-package",
         "name": "celebdb-open-datasets",
@@ -97,7 +104,7 @@ def main() -> None:
         "homepage": "https://celeb-db.com/en/stats/",
         "version": dt.date.today().isoformat(),
         "licenses": [{"name": "CC-BY-SA-4.0", "path": "https://creativecommons.org/licenses/by-sa/4.0/"}],
-        "sources": [{"title": "celeb-db.com (50,811 profiles)", "path": "https://celeb-db.com/en/about/"}],
+        "sources": [{"title": f"celeb-db.com ({profile_count} profiles)", "path": "https://celeb-db.com/en/about/"}],
         "resources": resources,
     }
     (REPO_ROOT / "datapackage.json").write_text(
