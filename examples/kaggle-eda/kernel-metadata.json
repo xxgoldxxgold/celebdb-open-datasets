@@ -1,0 +1,17 @@
+{
+  "id": "ryohase3/celeb-db-2027-open-statistics-eda",
+  "title": "celeb-db 2027 Open Statistics EDA",
+  "code_file": "celeb-db-2027-open-statistics-eda.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "ryohase3/celeb-db-open-statistical-datasets"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
